@@ -1,0 +1,6 @@
+school = input("enter school friends name: ").split()
+college = input("enter college friends name: ").split()
+set1 = set(name.strip()for name in school)
+set2 = set(name.strip()for name in college)
+all = set1.union(set2)
+print("All friends (Set union method):", list(all))
